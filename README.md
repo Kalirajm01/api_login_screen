@@ -1,5 +1,7 @@
 # api_login_screen
 
+**Description:**
+
 **STEP 1:** Clone the repository from GitHub
 
 `gh repo clone Kalirajm01/api_login_screen`
@@ -11,3 +13,5 @@
 **STEP 3:** Run the project
 
 `flutter run`
+
+![Alt text](image-1.png)
