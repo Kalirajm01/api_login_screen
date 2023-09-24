@@ -14,4 +14,6 @@
 
 `flutter run`
 
+**Flow Chart:**
+
 ![Alt text](image-1.png)
