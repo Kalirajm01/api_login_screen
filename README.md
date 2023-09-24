@@ -1,13 +1,13 @@
 # api_login_screen
 
-STEP 1: Clone the repository from GitHub
+**STEP 1:** Clone the repository from GitHub
 
 `gh repo clone Kalirajm01/api_login_screen`
 
-STEP 2: Install the required dependencies
+**STEP 2:** Install the required dependencies
 
 `flutter pub get`
 
-STEP 3: Run the project
+**STEP 3:** Run the project
 
 `flutter run`
