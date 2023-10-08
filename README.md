@@ -17,3 +17,6 @@
 **Flow Chart:**
 
 ![Alt text](image-1.png)
+
+**User Interface Design:**
+![Alt text](image.png)
