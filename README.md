@@ -18,5 +18,5 @@
 
 ![Alt text](image-1.png)
 
-**User Interface Design:**
+**UI Design:**
 ![Alt text](image.png)
